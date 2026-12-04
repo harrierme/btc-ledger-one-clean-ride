@@ -44,8 +44,13 @@ If zero trades have filled by step 240, the bot takes one 20% buy on a
 weaker breakout (16-bar return > +80 bps, new 8-bar closing high). An
 entry with no filled trade ranks below every entry that traded and takes
 no prize, so a flat finish is worthless — but the fallback still requires
-a genuine momentum signal, never a blind filler trade. In every test
-regime the normal entry fires first, so the fallback never triggers there.
+a genuine momentum signal, never a blind filler trade. In the practice
+window the normal entry fires first, so the fallback never triggers
+there. In synthetic regimes with no normal entry by step 240 it can
+trigger (verified: it fires in the synthetic crash regime, seed 123,
+and in burst-crash, seed 99) — its effect is small (synthetic crash
+0.995 with the fallback modelled vs 0.999 without, still above the
+0.97 gate).
 
 ## Why these parameters
 
@@ -95,7 +100,10 @@ or network, so two runs on the same candles give identical decisions.
 - Practice is one 72-hour window (flat 48h, then alts +10% vs BTC in
   24h). The final window is a different, unseen regime.
 - In a steady-drift rally the bot scores ~1.00, not the 1.02+ the
-  research brief hoped for — no tested design reaches 1.02 in a rally
-  without dropping below 0.93 in flat/crash regimes. The design bets
-  that not bleeding beats swinging for a rally that may not come.
+  research brief hoped for — a 16-point grid over size {40,50} × trail
+  {200,250} × momentum-exit {120,150} × entry {175,200} proves no tested
+  design reaches 1.02 in a rally without dropping below 0.99 in
+  flat/crash/chop regimes (best rally 1.019, at flat 0.978 / crash
+  0.976). The design bets that not bleeding beats swinging for a rally
+  that may not come.
 - Top-3 probability is low (~1–3%): 1,553+ entries, 3 paid places.

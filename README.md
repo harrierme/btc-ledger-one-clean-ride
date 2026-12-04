@@ -54,16 +54,16 @@ extra seeds 5/99/2026):
 | Practice window | 1.0054 |
 | Block 1 (flat) | 1.0000 |
 | Block 2 (flat) | 0.9917 |
-| Block 3 (flat) | 0.9970 |
+| Block 3 (flat) | 0.9968 |
 | Block 4 (flat) | 1.0000 |
-| Block 5 (rally) | 1.0050 |
-| Block 6 (rally) | 0.9960 |
+| Block 5 (rally) | 1.0045 |
+| Block 6 (rally) | 0.9958 |
 | Synthetic flat | 0.995 (extra seeds 0.996) |
-| Synthetic crash (−10%/72 h) | 0.999 (extra seeds 0.996) |
+| Synthetic crash (−10%/72 h) | 0.995 (extra seeds 0.996) |
 | Synthetic rally (+10%/72 h) | 0.999 (extra seeds 0.997) |
 | Synthetic chop | 0.992 (extra seeds 0.996) |
 | Burst rally (+10% in 12 h) | 1.0070 |
-| Burst crash (−10% in 12 h) | 0.9951 |
+| Burst crash (−10% in 12 h) | 0.9944 |
 
 Max drawdown in any block: 0.42%. Worst score across all tests: 0.9917.
 
