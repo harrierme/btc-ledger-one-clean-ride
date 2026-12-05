@@ -1,5 +1,11 @@
 # One Clean Ride — BTC Ledger bot
 
+[![make.fun](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4.svg)](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/harrierme/btc-ledger-one-clean-ride/rank.svg)](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+[![reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/harrierme/btc-ledger-one-clean-ride/reward.svg)](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+
+[BTC Ledger: Trade 14 Assets, Keep the Most BTC](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+
 Long-only BTC-ledger bot for make.fun's "BTC Ledger: Trade 14 Assets, Keep
 the Most BTC" (`u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4`).
 One position at a time, 2–6 trades per 72-hour window, scored on
